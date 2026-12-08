@@ -1,0 +1,19 @@
+/* ==UserStyle==
+@name           Filimo Subtitle Font Size
+@namespace      filimo-subtitle-font
+@version        1.0.0
+@description    Increase Filimo video player subtitle font size to 36px for better readability
+@author         AliReza Chegini
+@license        MIT
+@match          https://www.filimo.com/*
+==/UserStyle== */
+
+@-moz-document domain("filimo.com") {
+    :root {
+        --filimo-subtitle-size: 36px;
+    }
+    .rp-absolute.rp-left-1\/2.rp-z-\[1000\].-rp-translate-x-1\/2,
+    .rp-absolute.rp-left-1\/2.rp-z-\[1000\].-rp-translate-x-1\/2 * {
+        font-size: var(--filimo-subtitle-size) !important;
+    }
+}
