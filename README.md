@@ -11,6 +11,16 @@ A [Stylus](https://add0n.com/stylus.html) userstyle that increases the subtitle 
 
 ## Installation
 
+### Option 1: Install from UserStyles.world (Recommended)
+
+The easiest way to install this style is directly from UserStyles.world:
+
+👉 **[Filimo Subtitle Font Size on UserStyles.world](https://userstyles.world/style/31953/filimo-subtitle-font-size)**
+
+Click the **"Install"** button on that page — Stylus will detect it and install automatically.
+
+### Option 2: Install from this repository
+
 1. Install the **Stylus** extension for your browser:
    - [Chrome / Edge / Brave](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
    - [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/)
